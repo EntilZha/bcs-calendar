@@ -1,56 +1,5 @@
 [
   {
-    "id": "6479c09ca01f",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1945/29890980/0/0",
-    "title": "Neighborhood Bird Outing: Marymoor Park DOG FRIENDLY",
-    "start": "2026-10-31T08:00:00-07:00",
-    "end": "2026-10-31T11:00:00-07:00",
-    "startDate": "2026-10-31",
-    "endDate": "2026-10-31",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\n\nLeaders: Kathy Kaplan (she/her)\n\nMeeting Point: 8am at Parking Lot C\n\nBike Parking: Yes, bike rack\n\nTrip Accessibility: Trip Accessibility: 1 (leisurely pace), B (soft ground, sand, gravel, dirt roads), ~3 miles walking\n\n\nJoin us as we go birding on the Eastside at Marymoor Park! And yes, you read that right: we are offering dog friendly neighborhood outings!\n\nWell behaved dogs welcome on leash while on trails and off leash as applicable during the off leash dog park section. Please leave dogs at home if they're not friendly or just too excitable towards people, dogs or birds.\n\nIt's Halloween, so let's run the dogs and see some birds before all the evening shenanigans start! Costumes welcome if you are so inclined.\n\nWe will walk a large loop around the park, covering a diverse range of habitats including meadows, woods, marsh, the north end of Lake Sammamish, the Sammamish River, and community garden. Birders of all levels and ages are welcome. Note that about half this walk is in the off-leash dog area. We’ll spend about 2-1/2 to 3 hours in the field. Bring layers, rain gear, water and snacks. Done around 11am or so. Marymoor charges $1.25 for parking.",
-    "location": "Marymoor Park, Parking Lot C",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1945/1793458800000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Drop-in"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6ab56aee47d5d2eab1e8dcc2/scaled_1024.jpg",
-    "image": "/src/assets/events/6479c09ca01f.jpg"
-  },
-  {
-    "id": "e7286f514602",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1934/29891010/0/0",
-    "title": "Neighborhood Bird Outing: Ballard Locks",
-    "start": "2026-10-31T08:30:00-07:00",
-    "end": "2026-10-31T10:00:00-07:00",
-    "startDate": "2026-10-31",
-    "endDate": "2026-10-31",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: John Leszczynski & Elaine Chuang\n\nMeeting Point: In front of the Ballard Locks Visitor Center. For those driving, note that on the Ballard side of the Locks, there is a paid parking lot at the main entrance, and limited nearby street parking. There is free parking in a small lot in Commodore Park on the Magnolia side (south side).\n\nBike Parking: Bike racks near visitor center\n\nTrip Accessibility: 1 (leisurely pace), B (mostly solid pavement but some steps and steep hills) ~ 1 mil\n\nThe meeting of salt and fresh water at the Ballard Locks makes for an interesting mix of species, many of which can be observed at close range. Join us the last Saturday of each month to watch an ever-changing cast of birds. Seasonal visitors integrate with year-round residents like Belted Kingfishers, Cormorants, and Great Blue Herons. Cared for by the horticulture staff, the surrounding grounds are also habitat for “the usual suspects” for our region. This is a great walk for all, including beginners: no experience is necessary! If you can, bring binoculars; they are available on loan from the Birds Connect Seattle Retail Space located at 616 Olive Way, Seattle, WA. Please call 206-523-4483 to reserve a pair.",
-    "location": "Ballard Locks Visitor Center, 3015 NW 54th St, Seattle, WA 98107, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1934/1793460600000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle",
-      "Drop-in"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6a078f8b64f49cafac71511b/scaled_1024.jpg",
-    "image": "/src/assets/events/e7286f514602.jpg"
-  },
-  {
     "id": "c570e92ee6c2",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1971/29892420/0/0",
     "title": "Field Trip: Everett Sewage Lagoons and Spencer Island",
