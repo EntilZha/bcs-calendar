@@ -1084,6 +1084,32 @@
     "image": "/src/assets/events/1888736acc90.jpg"
   },
   {
+    "id": "e5c53d170091",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2014/29941560/0/0",
+    "title": "Bike Event: Ride for the Raptors with Cascade Bicycle Club (Partner Event)",
+    "start": "2026-12-05T10:00:00-08:00",
+    "end": "2026-12-05T14:30:00-08:00",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "allDay": false,
+    "multiDay": false,
+    "description": "REGISTER https://cascade.org/rides-events/91083\n\nThe Samish Flats are one of the best locations in the state for viewing migrating raptors. A dozen or more species are recorded most years including Bald Eagle, Red-tailed Hawk, Rough-legged Hawk, Northern Harrier, and five falcons (American Kestrel, Merlin, Gyrfalcon, Peregrine Falcon, and Prairie Falcon). Ten species of owls have been observed on the flats or in the adjacent forested foothills with Short-eared Owl being frequently observed. Shorebirds, Trumpeter and Tundra Swans, snow geese, and 25 other species of waterfowl are commonly observed in the various ponds and waterways.\n\nThis is a scenic, steady-paced ride (12-14 mph) paralleling Padilla Bay and crisscrossing the Samish Flats. The first and last 2 miles of this route are fine, packed gravel and are suitable for road bikes. The ride is mostly flat with only one significant hill; everyone may climb the hill at their own pace, and we will regroup at the top. This ride is as much about enjoying birds and nature as it is about riding a bicycle.\n\nWe will meet at the Padilla Bay trailhead where there is a Honey Bucket, but no water. Because the parking lot is small, carpooling is strongly encouraged. To get to the trailhead take your favorite route towards Anacortes. From Highway 20 turn right on Bayview Edison Road. The Padilla Bay trailhead is on your left less than a mile north of this intersection. We will stop for a picnic lunch at The Bread Farm in Edison (mile 14 - no indoor seating) where you can buy pastries and coffee. Bring water and any food you may want.\n\nPlease be ready to ride at 10:00. We will start with a required safety briefing and roll out when that's done. All riders must attend the safety briefing to participate. Be sure to bring a spare tube as well as the tools and knowledge to fix a flat - we will stay with you while you fix a flat. If the roads are wet, please have fenders or plan on riding at the end of the line.\n\nTypically rides of this distance take about 3 hours. Because we will be stopping to watch birds, the ride is likely to take at least 4 hours and possibly longer.\n\nNote: If weather conditions meet the weather cancellation criterion listed in the Weather Status block (including rain, freezing weather, ice or snow, or high winds) or if there are unforeseen hazardous riding conditions or other unexpected events, the Ride Leader will cancel the ride and all registered riders will be sent a notification email. I plan to make a weather-related ride cancellation decision at least three hours in advance of the start time. If the ride is canceled at least three hours before the start, Ride Leader(s) will not be at the start location. Please check before leaving for the ride.\n\nREGISTER https://cascade.org/rides-events/91083\n\nThis event is organized by Cascade Bicycle Club. Please direct any questions directly to their organization.",
+    "location": "",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2014/1796493600000",
+    "status": "",
+    "categories": [
+      "Field-Trips",
+      "Recommended",
+      "Partner"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": null,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6171f99c6dab1052f0772095/scaled_1024.jpg",
+    "image": "/src/assets/events/e5c53d170091.jpg"
+  },
+  {
     "id": "a4a4d18bfa98",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1972/29941560/0/0",
     "title": "Holiday Open House",
