@@ -1,32 +1,5 @@
 [
   {
-    "id": "367b88b0aa99",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1680/29897055/0/0",
-    "title": "Birds of Seattle Lunch and Learn",
-    "start": "2026-11-04T12:15:00-08:00",
-    "end": "2026-11-04T12:45:00-08:00",
-    "startDate": "2026-11-04",
-    "endDate": "2026-11-04",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Every Wednesday from 12:15-12:30 p.m., drop by Birds Connect Seattle to learn about the wonderful world of birds during your lunch break.\n\nJoin a local bird enthusiast to learn about how to spot and identify common birds of Seattle. You'll be able to touch preserved bird specimens and learn some common bird calls and songs.\n\nBring your curiosity, along with a lunch, snack, or a friend. This event is free and all are welcome. No pre-registration required.\n\nFree access to Lunch and Learns supported by:",
-    "location": "Birds Connect Seattle headquarters and retail space (ground floor presentation area), 616 Olive Wy, Seattle, WA 98101, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1680/1793823300000",
-    "status": "",
-    "categories": [
-      "Drop-in",
-      "Education",
-      "HQ",
-      "at-BCS-Headquarters"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/688b94eb40792e03c2a187d2/scaled_384.jpg",
-    "image": "/src/assets/events/367b88b0aa99.jpg"
-  },
-  {
     "id": "3e5222d4e50f",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1957/29898300/0/0",
     "title": "Neighborhood Bird Outing: Carkeek Park",
@@ -50,31 +23,6 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
     "image": "/src/assets/events/3e5222d4e50f.jpg"
-  },
-  {
-    "id": "2e1a3c647e95",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1940/29898300/0/0",
-    "title": "Neighborhood Bird Outing: Lake Union Park",
-    "start": "2026-11-05T09:00:00-08:00",
-    "end": "2026-11-05T10:00:00-08:00",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-05",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeader: Dave Galvin (206-718-5397 day of only)\nMeeting Point: Southwest corner of Lake Union at Valley Street and Westlake Avenue North.\n\nBike Parking: Yes, immediately nearby bike racks are available.\n\nTrip Accessibility: 1(leisurely pace), A (solid pavement, sidewalk, mostly level), ~ less than a quarter mile.\n\nBeginner’s bird walk along the SW shore of Lake Union. Good for close views of waterfowl through the winter months. The path is all paved, totally flat, and very wheel-chair-accessible. Dress for winter weather. Bring binoculars if you have access to them. Explore South Lake union after the walk, including the Museum of History and Industry (MOHAI) as well as nearby Center for Wooden Boats. We often stop at the MOHAI Cafe for coffee after the walk at 10, to warm up and enjoy more conversation indoors. Parking is limited, best along Westlake to the northwest of our meeting spot. Public transit is recommended. Find a map and more information on the Lake Union Park http://www.seattle.gov/parks/find/parks/lake-union-park website.\n\nThe walk will be slow-paced and leisurely, and may include some walking on dirt trails at a low to moderate incline. In Seattle, it is always possible that weather will be cool, windy, and/or rainy, so participants are encouraged to check the weather forecast prior to the walk and to dress/prepare accordingly (e.g., warm clothes, sturdy shoes, and rain gear for wet weather). The leader will have a pair of binoculars, a spotting scope, and a field guide. Participants are encouraged to bring their own binoculars, telescopes, and/or cameras if they have them.",
-    "location": "Lake Union Meeting Location, 950 Valley St, Seattle, WA 98109, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1940/1793898000000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
-    "image": "/src/assets/events/2e1a3c647e95.jpg"
   },
   {
     "id": "00119c183ba7",
