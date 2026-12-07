@@ -1,58 +1,5 @@
 [
   {
-    "id": "3e5222d4e50f",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1957/29898300/0/0",
-    "title": "Neighborhood Bird Outing: Carkeek Park",
-    "start": "2026-11-05T09:00:00-08:00",
-    "end": "2026-11-05T12:00:00-08:00",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-05",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeader: Cinny Burrell (she/her) and David Selk (he/him)\n\nMeeting Point: 9:00am Meet in the parking lot closest to Carkeek Park Beach Playground, which is the last parking lot furthest into the park. Carkeek Park is forested ravine along Puget Sound between the Blue Ridge and Broadview neighborhoods. The vehicle entrance is at 6th Avenue NW just off of NW 100th Place.\n\nTrip Accessibility: 1, C, 1-2 miles walking distance\n\nBike Parking: Some bike parking available\n\nWe will explore wooded areas on the west side of the park as well as search for water birds on Puget Sound. November MAY also present the spectacle of coho or chum salmon returning to their spawning grounds in Piper Creek, which runs through the park. We will check out the stream in search of these amazing fish.",
-    "location": "Carkeek Meeting Location, Parking lot, NW Carkeek Park Rd, Seattle, WA 98177, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1957/1793898000000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
-    "image": "/src/assets/events/3e5222d4e50f.jpg"
-  },
-  {
-    "id": "00119c183ba7",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1974/29898870/0/0",
-    "title": "In-person Class: Sing your heart out, Sister! with Whitney Neufeld-Kaiser",
-    "start": "2026-11-05T18:30:00-08:00",
-    "end": "2026-11-05T20:30:00-08:00",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-05",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Register here https://secure.birdsconnectsea.org/a/class-sing-your-heart-out-sister-2026\n\nOnly male birds sing, right? Wrong! Black-headed Grosbeak, American Dipper, Canyon Wren…the males of these species produce spectacular songs. Do the females also sing? (Yes!) Do they sing for the same reasons as males do? Why have we only recently realized that female birds sing? What's changed? Which female birds sing? What can you learn about the world around you when you recognize a female singing? We'll tackle these questions and listen to a lot of recordings in this one-session, in-person class.\n\nLocation: Birds Connect Seattle Conference Room (Tower Building, 1809 7th Ave, Seattle, WA 98101)",
-    "location": "",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1974/1793932200000",
-    "status": "",
-    "categories": [
-      "Classes",
-      "Education"
-    ],
-    "registration": {
-      "label": "Register",
-      "url": "https://secure.birdsconnectsea.org/a/class-sing-your-heart-out-sister-2026"
-    },
-    "registrationUrl": "https://secure.birdsconnectsea.org/a/class-sing-your-heart-out-sister-2026",
-    "registrationRequired": true,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6ac02039ecf0e8b653cf01bf/scaled_512.jpg",
-    "image": "/src/assets/events/00119c183ba7.jpg"
-  },
-  {
     "id": "b13056c66e6d",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1926/29900640/0/0",
     "title": "Partner Event: Seattle Forest Week",
