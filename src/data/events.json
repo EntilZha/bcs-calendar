@@ -26,35 +26,6 @@
     "image": "/src/assets/events/b13056c66e6d.jpg"
   },
   {
-    "id": "211be9ad70f6",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1973/29901210/0/0",
-    "title": "Shrink Plastic Fridge Magnet Workshop",
-    "start": "2026-11-07T09:30:00-08:00",
-    "end": "2026-11-07T11:30:00-08:00",
-    "startDate": "2026-11-07",
-    "endDate": "2026-11-07",
-    "allDay": false,
-    "multiDay": false,
-    "description": "REGISTER https://secure.birdsconnectsea.org/a/shrink-plastic-magnet-workshop\n\nDate/Time: Saturday, November 7, 9:30-11:30 a.m.\n\nLocation: Tower Building 3rd Floor Conference Room. Meet at Birds Connect Seattle headquarters (616 Olive Way)\n\nLeaders: Ian Jan (he/him), Gina Simmons (she/her), Emi Nye (she/her)\n\nCome make fridge magnets using shrink plastic at a crafting workshop led by NextGen Council members Ian, Gina, and Emi! Supplies are included in the registration fee. Bring your ideas to life!\n\nThis event is hosted by the Birds Connect Seattle NextGen Council and is open to folks of all ages.",
-    "location": "Birds Connect Seattle headquarters, 616 Olive Wy, Seattle, WA 98101, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1973/1794072600000",
-    "status": "",
-    "categories": [
-      "Classes",
-      "at-BCS-Headquarters",
-      "NextGen"
-    ],
-    "registration": {
-      "label": "Register",
-      "url": "https://secure.birdsconnectsea.org/a/shrink-plastic-magnet-workshop"
-    },
-    "registrationUrl": "https://secure.birdsconnectsea.org/a/shrink-plastic-magnet-workshop",
-    "registrationRequired": true,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6ac3d5b797143642acee2c2d/scaled_1024.jpg",
-    "image": "/src/assets/events/211be9ad70f6.jpg"
-  },
-  {
     "id": "cf8fda270098",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1959/29902455/0/0",
     "title": "Neighborhood Bird Outing: Sunrise Photography at Union Bay with NextGen",
@@ -1746,32 +1717,6 @@
     "image": "/src/assets/events/87eaf8da4fc2.jpg"
   },
   {
-    "id": "755195a2379e",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1875/29989020/0/0",
-    "title": "Neighborhood Bird Outing: Olympic Sculpture Park and Pier 70",
-    "start": "2027-01-07T09:00:00-08:00",
-    "end": "2027-01-07T11:00:00-08:00",
-    "startDate": "2027-01-07",
-    "endDate": "2027-01-07",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Tom Leschine (he/him) and Dave Galvin (he/him) 206-718-0054\nMeeting Point: PACCAR PAVILION main entrance at Corner of Western and Broad. 2901 Western Ave, Seattle 98121\n\nTrip Accessibility: Pace 1, Terrain B. Leisurely walking approx. 1/2 mile total. One downhill section to waterfront via steps or chip trail of moderate steepness. Many participants walk uphill back to PACCAR Pavilion area at end of outing, where they've parked their cars.\n\nThe OSP is mostly open and grassy with interspersed plantings of native vegetation and attracting fall and winter passerines typical of such urban environments. Occasional raptors present with the usual gulls and crows overhead. Pier 70 is completely different, featuring the seabird species that typically overwinter in Central Puget Sound. Expect a variety of overwintering gulls, diving ducks, alcids, and grebes, many close in and providing good views. Occasional surprises pop up in either location. For directions and more information go to the Olympic Sculpture Park http://www.seattleartmuseum.org/visit/olympic-sculpture-park website.",
-    "location": "Paccar Pavilion, 2901 Western Ave, Seattle, WA 98121, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1875/1799341200000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle",
-      "Drop-in"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
-    "image": "/src/assets/events/755195a2379e.jpg"
-  },
-  {
     "id": "6a306eec5520",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1978/29989560/0/0",
     "title": "Online Class: Gull Identification - Shades of Gray or a Red Herring? w/ Mike Donahue",
@@ -1880,6 +1825,32 @@
     "image": "/src/assets/events/92f23f1920ad.jpg"
   },
   {
+    "id": "d3296699ae67",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1875/29999100/0/0",
+    "title": "Neighborhood Bird Outing: Olympic Sculpture Park and Pier 70",
+    "start": "2027-01-14T09:00:00-08:00",
+    "end": "2027-01-14T11:00:00-08:00",
+    "startDate": "2027-01-14",
+    "endDate": "2027-01-14",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Tom Leschine (he/him) and Dave Galvin (he/him) 206-718-0054\nMeeting Point: PACCAR PAVILION main entrance at Corner of Western and Broad. 2901 Western Ave, Seattle 98121\n\nTrip Accessibility: Pace 1, Terrain B. Leisurely walking approx. 1/2 mile total. One downhill section to waterfront via steps or chip trail of moderate steepness. Many participants walk uphill back to PACCAR Pavilion area at end of outing, where they've parked their cars.\n\nThe OSP is mostly open and grassy with interspersed plantings of native vegetation and attracting fall and winter passerines typical of such urban environments. Occasional raptors present with the usual gulls and crows overhead. Pier 70 is completely different, featuring the seabird species that typically overwinter in Central Puget Sound. Expect a variety of overwintering gulls, diving ducks, alcids, and grebes, many close in and providing good views. Occasional surprises pop up in either location. For directions and more information go to the Olympic Sculpture Park http://www.seattleartmuseum.org/visit/olympic-sculpture-park website.",
+    "location": "Paccar Pavilion, 2901 Western Ave, Seattle, WA 98121, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1875/1799946000000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/d3296699ae67.jpg"
+  },
+  {
     "id": "f35ada8032c7",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1977/29999640/0/0",
     "title": "Online Class: Jays, Magpies, Crows, and Ravens of Washington w/ John Rakestraw",
@@ -1961,6 +1932,34 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/69be035ab5a6eb2d374f1826/scaled_1024.jpg",
     "image": "/src/assets/events/8e3457aa34b3.jpg"
+  },
+  {
+    "id": "b0bdfd59f54f",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2015/30006870/0/0",
+    "title": "In-Person Class: Owl Photography with Marcus Donner",
+    "start": "2027-01-19T18:30:00-08:00",
+    "end": "2027-01-19T20:00:00-08:00",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-19",
+    "allDay": false,
+    "multiDay": false,
+    "description": "REGISTER https://secure.birdsconnectsea.org/a/owlphoto27\n\nLearn how to photograph owls and birds the photojournalist's way through storytelling. Instructor Marcus Donner believes you don't need to travel far away to be a wildlife photographer. You can make great wildlife photos in your own city or town. Today owls are at deadly risk from anti-coagulant rodenticides. Learn how the storytelling power of photography can educate with empathy.\n\nInstructor Bio: Marcus Donner is a German-Mexican-American award winning photographer. Marcus' career started when he was 13 years old and fell in love with photography while working on his junior high yearbook. He worked jobs after school to buy his first camera—a Nikon EM—at age 16 from a local pawnshop. Birds and chipmunks were among his first photo subjects. His professional photography career includes working at a daily newspaper, the Winter Olympics, teaching workshops, and gallery shows of his wildlife photography.\n\nPhoto Credit: Marcus Donner",
+    "location": "Tower Building Lobby, 1809 7th Ave, Seattle, WA 98101, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2015/1800412200000",
+    "status": "",
+    "categories": [
+      "Classes",
+      "Conservation"
+    ],
+    "registration": {
+      "label": "Register",
+      "url": "https://secure.birdsconnectsea.org/a/owlphoto27"
+    },
+    "registrationUrl": "https://secure.birdsconnectsea.org/a/owlphoto27",
+    "registrationRequired": true,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6b1755d6c16125e625dccff8/scaled_1024.jpg",
+    "image": "/src/assets/events/b0bdfd59f54f.jpg"
   },
   {
     "id": "0d5af1411a1f",
@@ -2124,6 +2123,35 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6ab6b6c147d5d2eab1fd19ad/scaled_512.jpg",
     "image": "/src/assets/events/03df62995a57.jpg"
+  },
+  {
+    "id": "acfcb21d5054",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2016/30028440/0/0",
+    "title": "American Red Cross Adult & Pediatric CPR/AED/First Aid Course",
+    "start": "2027-02-03T18:00:00-08:00",
+    "end": "2027-02-03T20:00:00-08:00",
+    "startDate": "2027-02-03",
+    "endDate": "2027-02-03",
+    "allDay": false,
+    "multiDay": false,
+    "description": "REGISTER https://secure.birdsconnectsea.org/a/bcs_cpr_2027\n\nBirds Connect Seattle (BCS) offers free American Red Cross Adult and Pediatric CPR/AED/First Aid courses for current BCS volunteers. The certification is valid for two years. You will need to complete about four hours of online learning prior to the in-person session on February 3.",
+    "location": "Birds Connect Seattle headquarters and retail space (ground floor presentation area), 616 Olive Wy, Seattle, WA 98101, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2016/1801706400000",
+    "status": "",
+    "categories": [
+      "Education",
+      "Volunteer",
+      "Volunteer-Training"
+    ],
+    "registration": {
+      "label": "Register",
+      "url": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027"
+    },
+    "registrationUrl": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027",
+    "registrationRequired": true,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/68dd638d22a0d722d9744a2e/scaled_1024.jpg",
+    "image": "/src/assets/events/acfcb21d5054.jpg"
   },
   {
     "id": "13357fab9cb1",
@@ -2769,6 +2797,35 @@
     "image": "/src/assets/events/d76302e0b630.jpg"
   },
   {
+    "id": "072f0bcbd78c",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2017/30218340/0/0",
+    "title": "American Red Cross Adult & Pediatric CPR/AED/First Aid Course",
+    "start": "2027-06-15T16:00:00-07:00",
+    "end": "2027-06-15T18:00:00-07:00",
+    "startDate": "2027-06-15",
+    "endDate": "2027-06-15",
+    "allDay": false,
+    "multiDay": false,
+    "description": "REGISTER https://secure.birdsconnectsea.org/a/bcs_cpr_2027\n\nBirds Connect Seattle (BCS) offers free American Red Cross Adult and Pediatric CPR/AED/First Aid courses for current BCS volunteers. The certification is valid for two years. You will need to complete about four hours of online learning prior to the in-person session on June 15.",
+    "location": "Birds Connect Seattle headquarters and retail space (ground floor presentation area), 616 Olive Wy, Seattle, WA 98101, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2017/1813100400000",
+    "status": "",
+    "categories": [
+      "Education",
+      "Volunteer",
+      "Volunteer-Training"
+    ],
+    "registration": {
+      "label": "Register",
+      "url": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027"
+    },
+    "registrationUrl": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027",
+    "registrationRequired": true,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/68dd638d22a0d722d9744a2e/scaled_1024.jpg",
+    "image": "/src/assets/events/072f0bcbd78c.jpg"
+  },
+  {
     "id": "ffa2a6f6cd97",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1983/30228360/0/0",
     "title": "Puget Sound Express Bird Watching and Puffin Cruise (Partner Event)",
@@ -2991,5 +3048,34 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/681292ac1ae3bf735ff2aac6/scaled_384.jpg",
     "image": "/src/assets/events/2afa119cb990.jpg"
+  },
+  {
+    "id": "7241a95cc284",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2018/30401340/0/0",
+    "title": "American Red Cross Adult & Pediatric CPR/AED/First Aid Course",
+    "start": "2027-10-20T18:00:00-07:00",
+    "end": "2027-10-20T20:00:00-07:00",
+    "startDate": "2027-10-20",
+    "endDate": "2027-10-20",
+    "allDay": false,
+    "multiDay": false,
+    "description": "REGISTER https://secure.birdsconnectsea.org/a/bcs_cpr_2027\n\nBirds Connect Seattle (BCS) offers free American Red Cross Adult and Pediatric CPR/AED/First Aid courses for current BCS volunteers. The certification is valid for two years. You will need to complete about four hours of online learning prior to the in-person session on October 20.",
+    "location": "Birds Connect Seattle headquarters and retail space (ground floor presentation area), 616 Olive Wy, Seattle, WA 98101, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2018/1824080400000",
+    "status": "",
+    "categories": [
+      "Education",
+      "Volunteer",
+      "Volunteer-Training"
+    ],
+    "registration": {
+      "label": "Register",
+      "url": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027"
+    },
+    "registrationUrl": "https://secure.birdsconnectsea.org/a/bcs_cpr_2027",
+    "registrationRequired": true,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/68dd638d22a0d722d9744a2e/scaled_1024.jpg",
+    "image": "/src/assets/events/7241a95cc284.jpg"
   }
 ]
