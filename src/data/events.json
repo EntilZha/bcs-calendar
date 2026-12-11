@@ -1692,6 +1692,32 @@
     "image": "/src/assets/events/6a306eec5520.jpg"
   },
   {
+    "id": "b3b214bbf37b",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2030/29991900/0/0",
+    "title": "Neighborhood Bird Outing: Carkeek Park",
+    "start": "2027-01-09T09:00:00-08:00",
+    "end": "2027-01-09T11:00:00-08:00",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeader: Nathaniel Peters\n\nMeeting Point: 9:00am Meet at the bulletin board by the railroad bridge to the beach, upper/west parking lot.\n\nTrip Accessibility: 1 (leisurely pace), C (hiking trails with gentle rolling hills), with multiple stops and room for discussion\n\nWinter is the BEST time for Puget Sound seabirds, and on this outing we will first focus on wintering seabirds. There are still birds to be found on land, so do not worry! Our over-wintering Anna's Hummingbirds are already nesting, Song Sparrows, Spotted Towhees, Winter Wrens, and occasional Varied Thrushes pick through the leaves and undergrowth. Banditries of Black-capped and Chestnut-backed Chickadees wander through the forest, and Pileated Woodpeckers tap their winter larder-snag food reserves. Crows gather in their largest communal numbers in winter, particularly at their nightly roosts. Did you know that Seattle has the largest North American Crow roost in the world?\n\nWe will begin our outing with a survey of the Puget Sound from the parking lot, followed by a walk of Carkeek's beach to the mouth of Piper's Creek. Afterwards, we will then explore the park’s new wetland area and beaver aqua-scaping efforts. Who knows what we may see!\n\nThe walk will be slow-paced and leisurely, and may include some walking on dirt trails at a low to moderate incline. In Seattle, it is always possible that weather will be cool, windy, and/or rainy, so participants are encouraged to check the weather forecast prior to the walk and to dress/prepare accordingly (e.g., warm clothes, sturdy shoes, and rain gear for wet weather). The leader will have a pair of binoculars, a spotting scope, and a field guide. Participants are encouraged to bring their own binoculars, telescopes, and/or cameras if they have them.",
+    "location": "Parking - Carkeek Park Beach, NW Carkeek Park Rd, Seattle, WA 98177, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2030/1799514000000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/b3b214bbf37b.jpg"
+  },
+  {
     "id": "1a8b895e8461",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2019/29991900/0/0",
     "title": "Neighborhood Bird Outing: News Years Resolution: Try Birding! UBNA (for young adults <40) + lunch",
@@ -1853,6 +1879,31 @@
     "image": "/src/assets/events/f35ada8032c7.jpg"
   },
   {
+    "id": "d274eee1fb82",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2023/30000510/0/0",
+    "title": "Neighborhood Bird Outing: Meadowbrook Pond Natural Area",
+    "start": "2027-01-15T08:30:00-08:00",
+    "end": "2027-01-15T10:00:00-08:00",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Cynthia Putnam (she/her) & Kathy Kaplan (she/her)\n\nMeeting Point: Meadowbrook Community Center, 10517 35th Ave NE, Seattle, WA\n\nBike Parking: Bike parking is in front of the community center.\n\nTrip Accessibility: 1 (leisurely pace), C (sidewalks and hiking trails), approx. 1 mile walking\n\nMeadowbrook Pond is a wonderful little sanctuary which features diverse wildlife, interesting foliage, sculptures and trails all integrated so that humans and wildlife alike can enjoy the surroundings. It also plays a very practical role, capturing sediment from Thornton Creek and reducing downstream impact. The natural area features a wetland, wildlife habitat and open space. Bridges and walking platforms extend across the pond enabling visitors to get closer to the wildlife living in and visiting the pond. We hope to encounter a mix of passerines, raptors, and waterfowl. A significant portion of the walk lends itself to finding birds by their sounds, enabling us to practice our birding-by-ear skills. Our route will cover no more than 1 mile and usually takes 1.5 hours, depending on what we see and hear. Dress for weather; bring binoculars, water & snacks. Over by 10:00am.",
+    "location": "Meadowbrook Community Center Parking Lot, 10517 35th Ave NE, Seattle, WA 98125, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2023/1800030600000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6851a4deebd73c1be23e8f6a/scaled_512.jpg",
+    "image": "/src/assets/events/d274eee1fb82.jpg"
+  },
+  {
     "id": "6903724c4f55",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2011/30001890/0/0",
     "title": "Field Trip: Skagit and Samish Flats",
@@ -1987,6 +2038,32 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6adbfe99f1c2349eeca216f8/scaled_768.jpg",
     "image": "/src/assets/events/270765782697.jpg"
+  },
+  {
+    "id": "3c37580a06cf",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2028/30012060/0/0",
+    "title": "Neighborhood Bird Outing: South Seattle College Arboretum and Chinese Gardens (for adults <40)",
+    "start": "2027-01-23T09:00:00-08:00",
+    "end": "2027-01-23T11:00:00-08:00",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Lindsey Johnson (she/her)--NextGen council member\n\nMeeting Point: 9:00am, 6000 16th Ave SW, Seattle, WA 98106. Entrance to the Arboretum is adjacent to the north parking lot\n\nBike Parking: Bike racks are available at the entrance.\n\nTrip Accessibility: 1 (leisurely pace), C (sidewalks and hiking trails), 1-2 miles\n\nJoin us in the Delridge Neighborhood as we explore the Arboretum and Seattle Chinese Gardens on the campus of South Seattle College. This walk will be about 1-2 miles on flat and low grade inclines on manicured gravel trails. Expect to see Sparrows, Juncos, and maybe even a Northern Flicker, Downy Woodpecker, or Anna's Hummingbird.\n\nThe College campus has a paid parking lot, and the adjacent street has free street parking.\n\nThis event is open to birders of all levels and for folks under 40.",
+    "location": "South Seattle College Arboretum",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2028/1800723600000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Drop-in",
+      "NextGen"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/69795ca12c97af2cfcb93e45/scaled_384.jpg",
+    "image": "/src/assets/events/3c37580a06cf.jpg"
   },
   {
     "id": "5d7d208cb998",
@@ -2183,6 +2260,32 @@
     "image": "/src/assets/events/13357fab9cb1.jpg"
   },
   {
+    "id": "89ab36d98acb",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2031/30032220/0/0",
+    "title": "Neighborhood Bird Outing: Carkeek Park",
+    "start": "2027-02-06T09:00:00-08:00",
+    "end": "2027-02-06T11:00:00-08:00",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeader: Nathaniel Peters\n\nMeeting Point: 9:00am Meet at the bulletin board by the railroad bridge to the beach, upper/west parking lot.\n\nTrip Accessibility: 1 (leisurely pace), C (hiking trails with gentle rolling hills), with multiple stops and room for discussion\n\nWinter is the BEST time for Puget Sound seabirds, and on this outing we will first focus on wintering seabirds. There are still birds to be found on land, so do not worry! Our over-wintering Anna's Hummingbirds are already nesting, Song Sparrows, Spotted Towhees, Winter Wrens, and occasional Varied Thrushes pick through the leaves and undergrowth. Banditries of Black-capped and Chestnut-backed Chickadees wander through the forest, and Pileated Woodpeckers tap their winter larder-snag food reserves. Crows gather in their largest communal numbers in winter, particularly at their nightly roosts. Did you know that Seattle has the largest North American Crow roost in the world?\n\nWe will begin our outing with a survey of the Puget Sound from the parking lot, followed by a walk of Carkeek's beach to the mouth of Piper's Creek. Afterwards, we will then explore the park’s new wetland area and beaver aqua-scaping efforts. Who knows what we may see!\n\nThe walk will be slow-paced and leisurely, and may include some walking on dirt trails at a low to moderate incline. In Seattle, it is always possible that weather will be cool, windy, and/or rainy, so participants are encouraged to check the weather forecast prior to the walk and to dress/prepare accordingly (e.g., warm clothes, sturdy shoes, and rain gear for wet weather). The leader will have a pair of binoculars, a spotting scope, and a field guide. Participants are encouraged to bring their own binoculars, telescopes, and/or cameras if they have them.",
+    "location": "Parking - Carkeek Park Beach, NW Carkeek Park Rd, Seattle, WA 98177, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2031/1801933200000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/89ab36d98acb.jpg"
+  },
+  {
     "id": "f6fdc75e81f6",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2021/30032220/0/0",
     "title": "Neighborhood Bird Outing: Juanita Bay Park (for young adults <40)",
@@ -2235,6 +2338,32 @@
     "image": "/src/assets/events/7928dd085b2e.jpg"
   },
   {
+    "id": "ea1025d30839",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2027/30033660/0/0",
+    "title": "Neighborhood Bird Outing: Meadowbrook Pond Natural Area (for adults <40)",
+    "start": "2027-02-07T09:00:00-08:00",
+    "end": "2027-02-07T11:00:00-08:00",
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-07",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Lindsey Johnson (she/her) and Anthony Pangelinan (he/him) --NextGen council members\n\nMeeting Point: Meadowbrook Community Center, 10517 35th Ave NE, Seattle, WA\n\nBike Parking: Bike parking is in front of the community center.\n\nTrip Accessibility: 1 (leisurely pace), C (sidewalks and hiking trails), approx. 1 mile walking\n\nJoin us for a relaxed walk through Meadowbrook Pond in Lake City. We will have a short walk, a little under 1 mile around the pond. Expect to see wading birds, ducks, and herons. Trails are accessible, featuring flat, wide trails, accessible parking, and restrooms across the street.",
+    "location": "Meadowbrook Community Center Parking Lot, 10517 35th Ave NE, Seattle, WA 98125, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2027/1802019600000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Drop-in",
+      "NextGen"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/69795ca12c97af2cfcb93e45/scaled_384.jpg",
+    "image": "/src/assets/events/ea1025d30839.jpg"
+  },
+  {
     "id": "a6a11f411d49",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2003/30033690/0/0",
     "title": "Children's Neighborhood Bird Outing: Seward Park",
@@ -2285,6 +2414,33 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
     "image": "/src/assets/events/dc959f4d01cb.jpg"
+  },
+  {
+    "id": "5ee30d6ee00e",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2033/30039600/0/0",
+    "title": "A Roadmap for Birds: Unveiling Birds Connect Seattle's Conservation Priorities (Virtual Presentation)",
+    "start": "2027-02-11T12:00:00-08:00",
+    "end": "2027-02-11T12:45:00-08:00",
+    "startDate": "2027-02-11",
+    "endDate": "2027-02-11",
+    "allDay": false,
+    "multiDay": false,
+    "description": "What does the future of bird conservation look like in our region, and how can we make the greatest impact for birds and the habitats we share?\n\nJoin Birds Connect Seattle's Conservation Director, Joshua Morris, and Executive Director, Claire Catania, for a virtual unveiling of our new conservation action plan. This plan—more than two years in the making—is the result of a structured, evidence-based planning process used by conservation organizations around the world. It brings together scientific research, local conditions, and Birds Connect Seattle's own organizational values to help ensure our work truly benefits people and birds.\n\nWe'll explore the key habitats that need protection, the species facing the greatest challenges, and the important connections between healthy ecosystems and human health and well-being. You'll gain insight into the research and thinking behind our priorities, where we're focusing our attention, and how we plan to turn this roadmap into meaningful action for birds and people across our region.\n\nWhether you've supported Birds Connect Seattle for years or are simply interested in the future of local urban conservation, we invite you to be part of this important presentation.\n\nSign up to attend our virtual presentation hosted on Zoom on Thursday, February 11, from 12:00-12:45 p.m. Click here to register. https://secure.birdsconnectsea.org/a/27conservationpriorities",
+    "location": "",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2033/1802376000000",
+    "status": "",
+    "categories": [
+      "Conservation"
+    ],
+    "registration": {
+      "label": "Sign Up to Attend",
+      "url": "https://secure.birdsconnectsea.org/a/27conservationpriorities"
+    },
+    "registrationUrl": "https://secure.birdsconnectsea.org/a/27conservationpriorities",
+    "registrationRequired": true,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6b1ac65e59c0365d54d67aa9/scaled_1024.jpg",
+    "image": "/src/assets/events/5ee30d6ee00e.jpg"
   },
   {
     "id": "d39025dda844",
@@ -2474,6 +2630,111 @@
     "image": "/src/assets/events/827e62c893d9.jpg"
   },
   {
+    "id": "fffdd6423131",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2024/30060990/0/0",
+    "title": "Neighborhood Bird Outing: Montlake Community Center/Portage Bay",
+    "start": "2027-02-26T08:30:00-08:00",
+    "end": "2027-02-26T10:00:00-08:00",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Cynthia Putnam (she/her) & Kathy Kaplan (she/her)\n\nMeeting Point: Montlake Community Center, 1618 East Calhoun St. Street parking in residential neighborhood on East Calhoun St. or in community center parking lot. Metro Transit Buses 43, 48 and 49.\n\nBike Parking: Bike racks are available in the front of the community center.\n\nTrip Accessibility: 1 (leisurely pace), C (sidewalks and hiking trails), approx. 1 mile walking\n\nThis walk encompasses Montlake Playfield Park and West Montlake Park, providing opportunities to explore birds from several vantage points. It is good for viewing waterfowl in Portage Bay as well as woodland birds in the neighborhood parks. A portion of the walk lends itself to finding birds by their sounds, so we hope to practice our birding by ear skills. Our route will cover no more than 2 miles and usually takes 2 hours, depending on what we see and hear. Dress for weather; bring binoculars, water & snacks. Over by 10:00am.",
+    "location": "Montlake Parking Lot, 1618 E Calhoun St, Seattle, WA 98112, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2024/1803659400000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/fffdd6423131.jpg"
+  },
+  {
+    "id": "05730148bad2",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2032/30072540/0/0",
+    "title": "Neighborhood Bird Outing: Carkeek Park",
+    "start": "2027-03-06T09:00:00-08:00",
+    "end": "2027-03-06T11:00:00-08:00",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeader: Nathaniel Peters\n\nMeeting Point: 9:00am Meet at the bulletin board by the railroad bridge to the beach, upper/west parking lot.\n\nTrip Accessibility: 1 (leisurely pace), C (hiking trails with gentle rolling hills), with multiple stops and room for discussion\n\nWinter is the BEST time for Puget Sound seabirds, and on this outing we will first focus on wintering seabirds. There are still birds to be found on land, so do not worry! Our over-wintering Anna's Hummingbirds are already nesting, Song Sparrows, Spotted Towhees, Winter Wrens, and occasional Varied Thrushes pick through the leaves and undergrowth. Banditries of Black-capped and Chestnut-backed Chickadees wander through the forest, and Pileated Woodpeckers tap their winter larder-snag food reserves. Crows gather in their largest communal numbers in winter, particularly at their nightly roosts. Did you know that Seattle has the largest North American Crow roost in the world?\n\nWe will begin our outing with a survey of the Puget Sound from the parking lot, followed by a walk of Carkeek's beach to the mouth of Piper's Creek. Afterwards, we will then explore the park’s new wetland area and beaver aqua-scaping efforts. Who knows what we may see!\n\nThe walk will be slow-paced and leisurely, and may include some walking on dirt trails at a low to moderate incline. In Seattle, it is always possible that weather will be cool, windy, and/or rainy, so participants are encouraged to check the weather forecast prior to the walk and to dress/prepare accordingly (e.g., warm clothes, sturdy shoes, and rain gear for wet weather). The leader will have a pair of binoculars, a spotting scope, and a field guide. Participants are encouraged to bring their own binoculars, telescopes, and/or cameras if they have them.",
+    "location": "Parking - Carkeek Park Beach, NW Carkeek Park Rd, Seattle, WA 98177, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2032/1804352400000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/05730148bad2.jpg"
+  },
+  {
+    "id": "459dd2aed477",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2022/30072540/0/0",
+    "title": "Neighborhood Bird Outing: Marymoor Park (for Young Adults <40) + PostDoc afterhang",
+    "start": "2027-03-06T09:00:00-08:00",
+    "end": "2027-03-06T11:00:00-08:00",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary. Outings occur rain or shine, though will be canceled for dangerous weather conditions. Please leave pets at home.\n\nLeaders: Jordan Juranek (she/her) and Emi Nye (she/her)--NextGen Council Members\n\nMeeting Point: Marymoor Parking Lot G. There are lots of lots in the park and can be confusing. On GoogleMaps, search \"Marymoor Parking Lot G\" and this is the correct location. West of Lots C and D and south of the Soccer Park 7. $1 to park.\n\nBike Racks: Bike racks, bring a lock\n\nTrip Accessibility: 1 (leisurely pace), B (soft ground, dirt). We will walk at a leisurely pace on mostly flat terrain and cover a distance of around ~2-3 miles.\n\n\nJoin NextGen Council members Jordan & Emi for a Neighborhood Bird Outing (NBO) at Marymoor Park! Marymoor Park is the perfect spot to spark one’s interest in birdwatching and bird enjoyment! We will have a few extra binoculars to borrow and guidebooks at the ready. We will enjoy the park from 9-11, with an after-walk hangout at nearby PostDoc Brewing from 11:30 AM-12:30 PM (brewery is all ages, alcoholic and non-alcoholic options for purchase, outside food ok, food truck on-site).\n\nBirders of all levels, especially beginners are welcome. Please bring binoculars; we will have a few extra pairs. Portable toilets are available in the park at the start and end of our route. There is a $1 fee to park and payable at the kiosks situated at each parking area.\n\nConsidered one of the birding hotspots of the East side, Marymoor Park features views of Lake Sammamish, the Sammamish river trail, and a diverse population of birds. This field trip is specifically designed for adults in their 20s and 30s, and welcomes bird enjoyers of all experience levels. Please try to arrive by the listed time for introductions. If late, look for a group of people holding binoculars! Join us for drinks afterwards at PostDoc Brewing. Rain or shine, please bring rain gear. Please leave dogs at home. Bird photography encouraged. Over by 12:30 PM.",
+    "location": "Marymoor Park Parking Lot G, 6046 West Lake Sammamish Pkwy NE, Redmond, WA 98052, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2022/1804352400000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "NextGen",
+      "Drop-in",
+      "Birds-Connect-Seattle"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/459dd2aed477.jpg"
+  },
+  {
+    "id": "927bad98b0e6",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2029/30073920/0/0",
+    "title": "Neighborhood Bird Outing: Green River Natural Resources Area (for adults <40)",
+    "start": "2027-03-07T08:00:00-08:00",
+    "end": "2027-03-07T10:30:00-08:00",
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-07",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Lindsey Johnson (she/her)--NextGen council member\n\nMeeting Point: 8:00AM at 22230 Russell Rd, Kent, WA 98032, Van Doren's Landing Park parking lot\n\nBike Parking: Bike racks are available at the parking lot\n\nTrip Accessibility: 2 (moderate, steady but able to maintain a conversation), C (hiking trails with gentle rolling hills), viewing tower stairs, 2 miles\n\nWe will begin at the Doren's Landing Park parking lot and wander through trails in the natural area, viewing wildlife from the ground and up from the viewing towers. This walk will be about 2 miles, mainly flat but including the stairs of the towers\n\nFrom the Website, \"What was once an abandoned sewage lagoon system is now one of the largest engineered multi-use wildlife refuges in the U.S. Use the adjacent trails or three viewing towers to observe over 100 bird species and enjoy expansive views of Kent and the Green River.\"\n\nThis event is open to birders of all levels and for folks under 40.",
+    "location": "Van Doren's Landing, 22230 Russell Rd, Kent, WA 98032, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2029/1804435200000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Drop-in",
+      "NextGen"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/69795ca12c97af2cfcb93e45/scaled_384.jpg",
+    "image": "/src/assets/events/927bad98b0e6.jpg"
+  },
+  {
     "id": "8ef0ee553aa5",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1997/30073950/0/0",
     "title": "Neighborhood Bird Outing: Arboretum Creek-Foster Island",
@@ -2602,6 +2863,58 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6aa2f0b6c21023da953388ed/scaled_1024.jpg",
     "image": "/src/assets/events/fdd321f00785.jpg"
+  },
+  {
+    "id": "8a2390964599",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2025/30094050/0/0",
+    "title": "Neighborhood Bird Outing: Union Bay Natural Area",
+    "start": "2027-03-21T08:30:00-07:00",
+    "end": "2027-03-21T10:30:00-07:00",
+    "startDate": "2027-03-21",
+    "endDate": "2027-03-21",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Kathy Kaplan (she/her) and Cynthia Putnam (she/her)\n\nMeeting Point: 8:30 AM. Meet at the kiosk near the entrance to the natural area. This kiosk is located on the NE Wahkiakum Lane near Goodfellow Grove. Please note that this meeting location is not in the parking lot.\n\nBike Parking: There is bike parking at the Center for Urban Horticulture.\n\nTrip Accessibility: Trip Accessibility: 1 (leisurely pace), B (mostly gravel trails, with some soft ground or mud), 1.5 to 2 miles walking\n\nUnion Bay Natural Area, just east of the University of Washington, offers a range of habitats: wetland to forest to open fields. We will walk the trails and adjoining waterways looking for resident songbirds and waterfowl. We will be walking gravel trails that may be muddy.\n\nBring binoculars, wear sturdy walking shoes, and dress in layers. Bring water/snacks if you wish. Over by 10:30am.",
+    "location": "Goodfellow Grove, NE Wahkiakum Ln, Seattle, WA 98105, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2025/1805643000000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/69795cee2c97af2cfcb93e65/scaled_384.jpg",
+    "image": "/src/assets/events/8a2390964599.jpg"
+  },
+  {
+    "id": "32631a4329c7",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2026/30102720/0/0",
+    "title": "Neighborhood Bird Outing: Carkeek Park Sit, Sip and Scope (All ages welcome!)",
+    "start": "2027-03-27T09:00:00-07:00",
+    "end": "2027-03-27T11:00:00-07:00",
+    "startDate": "2027-03-27",
+    "endDate": "2027-03-27",
+    "allDay": false,
+    "multiDay": false,
+    "description": "This event is open to ALL AGES!\n\nNeighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Anthony Pangelinan (he/him) and Jordan Juranek (she/her) --NextGen Council members\n\nMeeting Point: 9am at Carkeek Park, parking lot closest to the beach, next to the playground, overlooking the train tracks and bluffs.\n\nBike Parking: Outdoor bike racks available, bring a lock\n\nTrip Accessibility: 0, A, flat pavement, optional grass area. No walking. We will be set up near the park benches right next to the ADA parking spots. This bird outing is designed to be intentionally inclusive and accessible for beginner and advanced birders. Strollers and wheelchairs are welcome. Feel free to bring chairs if you like. If you have any questions about the accessibility of the outing, please contact us.\n\nDescription: This event is open to ALL AGES!\n\nJoin us at the bluff overlooking the beach at Carkeek Park where we will spend a relaxed morning with spotting scopes and coffees surveying the Puget Sound for sea and shore birds. This will be a laid-back morning so feel encouraged to stop in anytime between 9 and 11, bring snacks, beverages, and chairs. We will have scopes and binoculars available but please feel encouraged to bring your own binoculars as well. Restrooms are open at the park.\n\nTarget birds: Cormorants, Brants, Scoter, Murres, Buffleheads, Grebes, Loons, Mergansers, Goldeneye, Auklets, Bald Eagles, and more!",
+    "location": "Parking - Carkeek Park Beach, NW Carkeek Park Rd, Seattle, WA 98177, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2026/1806163200000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "Drop-in",
+      "NextGen"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
+    "image": "/src/assets/events/32631a4329c7.jpg"
   },
   {
     "id": "2e7f713af996",
