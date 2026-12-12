@@ -1,8 +1,8 @@
 {
   "source": "https://tockify.com/api/feeds/ics/birds.connect.sea",
   "calendar": "birds.connect.sea",
-  "crawledAt": "2026-12-10T18:49:27.069005-08:00",
-  "eventCount": 128,
+  "crawledAt": "2026-12-11T18:44:57.014040-08:00",
+  "eventCount": 127,
   "rawCategories": [
     "Bird-Outing",
     "Birds-Connect-Seattle",
@@ -25,7 +25,7 @@
     "Volunteer-Training",
     "at-BCS-Headquarters"
   ],
-  "registrationRequiredCount": 37,
+  "registrationRequiredCount": 35,
   "noRegistrationCount": 64,
-  "unknownRegistrationCount": 27
+  "unknownRegistrationCount": 28
 }
