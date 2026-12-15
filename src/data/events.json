@@ -26,34 +26,6 @@
     "image": "/src/assets/events/b13056c66e6d.jpg"
   },
   {
-    "id": "3a1a200e279c",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1976/29908920/0/0",
-    "title": "Online Class Series: Pelagic Birds with Mike Donahue",
-    "start": "2026-11-12T18:00:00-08:00",
-    "end": "2026-11-12T20:00:00-08:00",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-12",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Register https://secure.birdsconnectsea.org/a/pelagic-birds-2026\n\nPelagic means “of the open sea,” and the west coast of North America offers some of the best opportunities to see seabirds anywhere in the world. Westport, Washington, has offered pelagic field trips since the late 1960s. The rich waters 20-40 miles offshore support a diversity of birds —albatrosses, storm petrels, shearwaters, and jaegers—that spend much of the year in the waters far offshore at the edge of the continental shelf. If you've heard about pelagic birding and want to spend some time looking at those pages in your field guide you always skip over, this is the class for you. The class lectures will cover the diversity of seabirds and marine mammals found offshore, focusing on identification and natural history, plus tips for preparing for a pelagic trip. The instructor has been on more than 100 pelagic trips off the Washington coast!\n\nDates: Thursday, November 12 and 19, 2026, from 6:00 pm-8:00 pm over Zoom",
-    "location": "",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1976/1794535200000",
-    "status": "",
-    "categories": [
-      "Classes",
-      "Education"
-    ],
-    "registration": {
-      "label": "Register",
-      "url": "https://secure.birdsconnectsea.org/a/pelagic-birds-2026"
-    },
-    "registrationUrl": "https://secure.birdsconnectsea.org/a/pelagic-birds-2026",
-    "registrationRequired": true,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/6ac968d2341549b5aef89268/scaled_512.jpg",
-    "image": "/src/assets/events/3a1a200e279c.jpg"
-  },
-  {
     "id": "c7f472de5d7b",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1946/29911260/0/0",
     "title": "Children's Neighborhood Bird Outing: Meadowbrook Pond Natural Area",
@@ -1378,7 +1350,7 @@
   {
     "id": "0fedb8dea1d0",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2005/29963550/0/0",
-    "title": "Winter Volunteer Appreciation and CBC Recap",
+    "title": "Post CBC Potluck and Volunteer Celebration",
     "start": "2026-12-20T16:30:00-08:00",
     "end": "2026-12-20T19:00:00-08:00",
     "startDate": "2026-12-20",
