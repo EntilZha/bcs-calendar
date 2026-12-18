@@ -2341,33 +2341,6 @@
     "image": "/src/assets/events/03c7edcd3e8a.jpg"
   },
   {
-    "id": "79717c38a1fb",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1993/30053820/0/0",
-    "title": "Neighborhood Bird Outing: Sammamish River Trail, Redmond",
-    "start": "2027-02-21T09:00:00-08:00",
-    "end": "2027-02-21T11:00:00-08:00",
-    "startDate": "2027-02-21",
-    "endDate": "2027-02-21",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\n\nLeaders: Kanupria Sanu (she/her) and Andy Huynh (he/him)\n\nMeeting Point: We will meet directly outside the front doors of the Redmond Library (15990 NE 85th St, Redmond), the entrance facing the parking lot. There is a small plaza area there where everyone can gather comfortably before we head across the street to connect to the trail.\n\n  * Trip Accessibility: 1A. Fully paved, flat, and level trail. Total distance will be roughly 1.5 to 2 miles walking at a very gentle, slow pace focused on mindful observation.\n  * Parking: Plenty of free parking is available in the Redmond Library parking lot, including ADA-accessible spots.\n  * Bathrooms: Restrooms are available inside the library during operating hours.\n  * Bike Parking: Outdoor bicycle racks are available near the library entrance, allowing visitors to securely lock up standard frames and wheels during their visit.\n\n\nJoin us for a Mindful Birding Walk along the Sammamish River Trail!\n\nSlow down, engage your senses, and connect with the local environment on this gentle morning walk. Starting from the Redmond Library, we will quickly connect to the Sammamish River Trail, which offers a beautiful, open riparian habitat.\n\nThis walk is designed to be a mindful, slow-paced experience where we practice deep listening and observational awareness. The trail is completely paved and flat, making it highly accessible and a wonderful option for birders of all experience levels",
-    "location": "15990 NE 85th St, Redmond, WA 98052, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1993/1803229200000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle",
-      "NextGen",
-      "Drop-in"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/5c17e44ddf82fe60aa87e2a7/scaled_1024.jpg",
-    "image": "/src/assets/events/79717c38a1fb.jpg"
-  },
-  {
     "id": "c4326533da52",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1680/30058335/0/0",
     "title": "Birds of Seattle Lunch and Learn",
@@ -2578,6 +2551,33 @@
     "titleFlag": null,
     "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/697955a22c97af2cfcb93b57/scaled_1024.jpg",
     "image": "/src/assets/events/8ef0ee553aa5.jpg"
+  },
+  {
+    "id": "c2114f1b74b3",
+    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1993/30073980/0/0",
+    "title": "Neighborhood Bird Outing: Sammamish River Trail, Redmond",
+    "start": "2027-03-07T09:00:00-08:00",
+    "end": "2027-03-07T11:00:00-08:00",
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-07",
+    "allDay": false,
+    "multiDay": false,
+    "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\n\nLeaders: Kanupria Sanu (she/her) and Andy Huynh (he/him)\n\nMeeting Point: We will meet directly outside the front doors of the Redmond Library (15990 NE 85th St, Redmond), the entrance facing the parking lot. There is a small plaza area there where everyone can gather comfortably before we head across the street to connect to the trail.\n\n  * Trip Accessibility: 1A. Fully paved, flat, and level trail. Total distance will be roughly 1.5 to 2 miles walking at a very gentle, slow pace focused on mindful observation.\n  * Parking: Plenty of free parking is available in the Redmond Library parking lot, including ADA-accessible spots.\n  * Bathrooms: Restrooms are available inside the library during operating hours.\n  * Bike Parking: Outdoor bicycle racks are available near the library entrance, allowing visitors to securely lock up standard frames and wheels during their visit.\n\n\nJoin us for a Mindful Birding Walk along the Sammamish River Trail!\n\nSlow down, engage your senses, and connect with the local environment on this gentle morning walk. Starting from the Redmond Library, we will quickly connect to the Sammamish River Trail, which offers a beautiful, open riparian habitat.\n\nThis walk is designed to be a mindful, slow-paced experience where we practice deep listening and observational awareness. The trail is completely paved and flat, making it highly accessible and a wonderful option for birders of all experience levels",
+    "location": "15990 NE 85th St, Redmond, WA 98052, USA",
+    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1993/1804438800000",
+    "status": "",
+    "categories": [
+      "Bird-Outing",
+      "Birds-Connect-Seattle",
+      "NextGen",
+      "Drop-in"
+    ],
+    "registration": null,
+    "registrationUrl": null,
+    "registrationRequired": false,
+    "titleFlag": null,
+    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/5c17e44ddf82fe60aa87e2a7/scaled_1024.jpg",
+    "image": "/src/assets/events/c2114f1b74b3.jpg"
   },
   {
     "id": "23f09ed5247a",
