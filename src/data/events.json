@@ -1,57 +1,5 @@
 [
   {
-    "id": "8c28671303eb",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1922/29921340/0/0",
-    "title": "Neighborhood Bird Outing: Carkeek Park Scope and Sip (All ages welcome!)",
-    "start": "2026-11-21T09:00:00-08:00",
-    "end": "2026-11-21T11:00:00-08:00",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "allDay": false,
-    "multiDay": false,
-    "description": "This event is open to ALL AGES!\n\nNeighborhood Bird Outings are open to all with no pre-registration required. Group size will vary.\n\nOutings occur rain or shine, though will be canceled for dangerous weather conditions.\n\nPlease leave pets at home.\n\nLeaders: Jordan Juranek (she/her) and Lindsey Johnson (she/her) NextGen Council members\n\nMeeting Point: Carkeek Park: the parking lot closest to the beach, next to the playground. 950 NW Carkeek Park Rd, Seattle, WA 98177\n\nBike Parking: Outdoor bike racks available, bring a lock\n\nTrip Accessibility: 0, A, flat pavement, optional grass area. No walking. We will be set up near the park benches right next to the ADA parking spots. This bird outing is designed to be intentionally inclusive and accessible for beginner and advanced birders. Strollers and wheelchairs are welcome. Feel free to bring chairs if you like. If you have any questions about the accessibility of the outing, please contact us.\n\nDescription: Join us at the bluff overlooking the beach at Carkeek Park where we will spend a relaxed morning with spotting scopes and coffees surveying the Puget Sound for sea and shore birds. This will be a laid-back morning so feel encouraged to stop in anytime between 9 and 11, bring snacks, beverages, and chairs. We will have scopes and binoculars available but please feel encouraged to bring your own binoculars as well. Restrooms are open at the park.\n\nTarget birds: Cormorants, Brant, Scoter, Murres, Bufflehead, Grebes, Loons, Mergansers, Goldeneye, Auklets, Bald Eagle, and more!",
-    "location": "Parking - Carkeek Park Beach, NW Carkeek Park Rd, Seattle, WA 98177, USA",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1922/1795280400000",
-    "status": "",
-    "categories": [
-      "Bird-Outing",
-      "Birds-Connect-Seattle",
-      "Drop-in",
-      "NextGen"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": false,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/622fd1b60681f317f569c372/scaled_512.jpg",
-    "image": "/src/assets/events/8c28671303eb.jpg"
-  },
-  {
-    "id": "bf49a54edffd",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/2000/29921400/0/0",
-    "title": "University House Holiday Bazaar (Partner Event)",
-    "start": "2026-11-21T10:00:00-08:00",
-    "end": "2026-11-21T14:00:00-08:00",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "allDay": false,
-    "multiDay": false,
-    "description": "Kick off your holiday shopping with local and hand-made gifts for everyone on your list.\n\nAt the annual Holiday Bazaar University House residents and community vendors will have tables featuring handmade crafts, jewelry, knitted goods, custom art, holiday ornaments, and baked or canned goods.\n\nThere's no charge for admission and this event is open to the public.\n\nLong-time Birds Connect Seattle member and University House resident, Virginia Morrison, will be selling her hand-sewn creations with all sales being donated to Birds Connect Seattle.\n\nMore information about the event can be found HERE. https://www.wallyhood.org/2026/11/university-house-holiday-bazaar-2026-is-back/\n\nCheck Wallyhood https://www.wallyhood.org/ or contact University House Wallingford https://www.google.com/search?kgmid=%2Fg%2F1tfkqg8l directly at (206) 545-8400 with questions.",
-    "location": "University House Wallingford, 4400 Stone Way N, Seattle, WA 98103",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/2000/1795284000000",
-    "status": "",
-    "categories": [
-      "Partner",
-      "Retail"
-    ],
-    "registration": null,
-    "registrationUrl": null,
-    "registrationRequired": null,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/67225a90b2984c6f5723d5f8/scaled_1024.jpg",
-    "image": "/src/assets/events/bf49a54edffd.jpg"
-  },
-  {
     "id": "bf30b9e06b20",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1968/29926080/0/0",
     "title": "Field Trip: Owling at Seward Park",
