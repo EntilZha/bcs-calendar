@@ -1,33 +1,5 @@
 [
   {
-    "id": "bf30b9e06b20",
-    "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1968/29926080/0/0",
-    "title": "Field Trip: Owling at Seward Park",
-    "start": "2026-11-24T16:00:00-08:00",
-    "end": "2026-11-24T18:00:00-08:00",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-24",
-    "allDay": false,
-    "multiDay": false,
-    "description": "This event is at capacity. Click here to register for the WAITLIST. https://secure.birdsconnectsea.org/a/nov24owling\n\nLeaders: Jen Yu (she/her) and Penny Bolton (she/her)\n\nMeeting: 4:00pm, Seward Park Picnic Shelter 3 (drive up into the park on the north end to the first parking lot that you'll reach)\n\nLimit: 12\n\nAccessibility: 1 (leisurely, many stops to observe), C (dirt and gravel trails), 2-3 miles walking on gravel and dirt trails in the dim lighting with some elevation gain.\n\nWe will be birding in the darkness, please bring red light headlamps or red light flashlights to ensure your safety while walking at night. The old growth forest of Seward Park is home to several species of owls, including the Barred, Great Horned, and Barn Owls. Join us as we'll walk through the forested trails in search of these owls, where they are the most active at night! Birders of all experience levels are welcome. Over around 6:00 PM.\n\nField trips occur rain or shine, though will be canceled for dangerous weather conditions. Please leave pets at home. Binoculars can be rented from the Birds Connect Seattle retail space at 616 Olive Way, Seattle, WA 98101. Bathrooms are located next to Seward Park Audubon Center and portable toilets at the start and end of our route.",
-    "location": "Seward Park Picnic Shelter 3",
-    "detailUrl": "https://tockify.com/birds.connect.sea/detail/1968/1795564800000",
-    "status": "",
-    "categories": [
-      "Field-Trips",
-      "Birds-Connect-Seattle"
-    ],
-    "registration": {
-      "label": "Register",
-      "url": "https://secure.birdsconnectsea.org/a/nov24owling"
-    },
-    "registrationUrl": "https://secure.birdsconnectsea.org/a/nov24owling",
-    "registrationRequired": true,
-    "titleFlag": null,
-    "imageUrl": "https://d3flpus5evl89n.cloudfront.net/5bd0bf24df82fe081ab4aa5f/5c1991badf82fe1728be35bf/scaled_1024.jpg",
-    "image": "/src/assets/events/bf30b9e06b20.jpg"
-  },
-  {
     "id": "d392e5c62c55",
     "uid": "TKF/5bd0bf9bdf82fe081ab4af5c/1938/29927100/0/0",
     "title": "Neighborhood Bird Outing: Green Lake",
