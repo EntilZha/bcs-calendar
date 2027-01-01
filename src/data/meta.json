@@ -1,7 +1,7 @@
 {
   "source": "https://tockify.com/api/feeds/ics/birds.connect.sea",
   "calendar": "birds.connect.sea",
-  "crawledAt": "2026-12-31T09:27:02.290950-08:00",
+  "crawledAt": "2027-01-01T09:39:15.084884-08:00",
   "eventCount": 165,
   "rawCategories": [
     "Bird-Outing",
